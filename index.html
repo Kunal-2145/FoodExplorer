@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodExplorer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">FoodExplorer</h1>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Discover Delicious Dishes</h2>
+    <p>Search for any food and explore its ingredients, origin.</p>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search for a dish (e.g., Pizza....)">
+      <button onclick="searchFood()">Search</button>
+    </div>
+  </section>
+
+  <section class="filters">
+    <select id="categoryFilter" onchange="filterCategory()">
+      <option value="">All Categories</option>
+      <option value="Seafood">Seafood</option>
+      <option value="Vegetarian">Vegetarian</option>
+      <option value="Dessert">Dessert</option>
+    </select>
+
+  </section>
+
+  <section class="results" id="resultsContainer">
+  </section>
+
+  <div id="loader" class="loader hidden">Loading...</div>
+
+  <footer>
+    <p>Made by Kunal</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
